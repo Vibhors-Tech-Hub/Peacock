@@ -1,0 +1,10 @@
+Copyright (c) 2026 Vibhor
+
+Peacock uses separate licenses by directory. Unless noted otherwise in a file header, the full license text in each directory governs its contents:
+
+
+hardware/              CERN-OHL-S-2.0
+3D/                    CERN-OHL-S-2.0
+production/            CERN-OHL-S-2.0
+firmware/ec/           Apache-2.0
+firmware/linux-dt/     GPL-2.0-only
